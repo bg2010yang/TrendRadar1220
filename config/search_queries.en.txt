@@ -32,13 +32,16 @@ clickbait
 
 [SEARCH_TOPICS]
 
-[AI Policy & Regulation]
-AI infrastructure regulation policy latest update
-AI compute subsidy pilot policy
+# Pet industry and market news
+[Pet Industry News]
+pet economy market size funding latest news
+pet supplies brands earnings expansion latest
 @8
 ~7d
 
-[Open Source AI Releases]
-DeepSeek OR Qwen new open source model release
+# Pet policy and city management
+[Pet Policy & Regulation]
+pet regulation leash law registration latest policy
+pet-friendly city stray animals legislation latest
 @5
-~7d
+~14d

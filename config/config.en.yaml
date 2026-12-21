@@ -160,7 +160,7 @@ rss:
 #   - Built-in DeepSeek Search by default; extensible to other providers
 # ===============================================================
 web_search:
-  enabled: false                      # Enable web search (true=on, false=off, default off)
+  enabled: true                       # Enable web search (true=on, false=off, default off)
   provider: "deepseek"                # Search engine (default deepseek; extensible)
   queries_file: ""                    # Search queries file (empty → config/search_queries.txt)
                                       # Custom files can go in config/custom/search/
@@ -466,7 +466,7 @@ ai_analysis:
                                     # follow_report = follow report.mode (default)
                                     # daily / current / incremental = force the specified mode
 
-  max_news_for_analysis: 150        # Max number of news items for analysis (key to controlling token cost)
+  max_news_for_analysis: 40         # Max number of news items for analysis (key to controlling token cost)
                                     # Hot lists take the quota first; RSS uses the remainder; standalone is not limited
 
   include_rss: false                # Include RSS content in analysis (true=include, false=exclude)
@@ -474,7 +474,7 @@ ai_analysis:
   search_summary_max_chars: 300     # Max summary characters per web search result sent to AI
   include_standalone: true          # Include standalone-region data (true=include, false=exclude)
 
-  include_rank_timeline: true       # Rank-timeline detail level
+  include_rank_timeline: false      # Rank-timeline detail level
                                     # true = full trajectory (e.g. 1(09:30)→2(10:00)); more accurate but costs 0.5~1x more tokens
                                     # false = simplified format (rank range + occurrence count); cheaper
 
@@ -487,7 +487,7 @@ ai_analysis:
 # Translates push titles; does not cover AI analysis content
 # ===============================================================
 ai_translation:
-  enabled: true                     # Enable translation (true=on, false=off)
+  enabled: false                    # Enable translation (true=on, false=off)
   language: "English"               # Target language (e.g. "English", "Chinese", "Korean")
   prompt_file: "ai_translation_prompt.txt"   # Prompt file (relative to the config directory)
 

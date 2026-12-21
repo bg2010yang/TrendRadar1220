@@ -30,6 +30,10 @@
 [GLOBAL_FILTER]
 # Filter clickbait headlines
 震惊
+# Filter common false positives for broad pet words (cat/dog)
+cat's eye
+cats eye
+gossip column
 
 
 
@@ -155,6 +159,7 @@
 
 [Pet Hot Topics]
 /pet|pets|pet owner|pet parent|fur baby|pet care|pet-friendly|pet friendly|pet lover|pet adoption|stray animal|animal shelter|animal rescue/
+/\b(animal|animals|zoo|wildlife|veterinarian|vet visit|animal control|wild animal|rescue animal)\b/
 @15
 
 # ═══════════════════════════════════════════════════════════════
